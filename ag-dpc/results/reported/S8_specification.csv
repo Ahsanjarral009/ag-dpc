@@ -1,0 +1,21 @@
+Step,Rule or constant,Stopping condition / role
+Normalisation,min-max per feature; constant features 0,-
+Distances,"Euclidean, full nx n matrix; rows sorted with a stable sort",ties keep index order
+Candidate range,"k_= n (n>200), else (15,round(n/10))",-
+Candidates,"k=2,2+ k,<= k_, k=(1, k_/20)",at most about 20 candidates
+Stable k,"mode of R(k), ties to the smaller count; k* = rounded mean of its candidates","k=((2,k*),n-1)"
+Density,_i=k/_j=1k-1d_ij; zero sum replaced by machine,-
+Branch rule,"density-rank if n_roots<=1, root = no neighbour with strictly higher",-
+Density rank,"boundaries at empirical quantiles q/C, q=1,,C-1",returns directly; no noise rule
+Collapse guard,"k(3,0.7k), recompute and sub-clusters","while C<(C,2) and k>3; at most 9 passes for k<=68"
+Early ends,C<=1: one cluster; C<= C: sub-clusters returned,-
+Border neighbours,"k_b=(2,(round(k/2),2 n)); mutual cross-sub-cluster links",no link: sub-clusters returned
+Bridge fraction,"=0.1; m=((e_a,e_b),1) strongest links",-
+Connectivity gate,"centroid-Ward on normalised centroids if n_comp>C, cut at C",-
+Border-link merge,union-find in descending positive similarity,stops at C groups or when links run out
+Noise rule,Otsu threshold on 64-bin histogram of ; label C+1,only if 0.05<f_noise<0.30
+Degenerate input,n<= C: one cluster,-
+Output format,"JSON /, at most 8 claims, prefix \""claims"": [","greedy decoding, 448 new tokens, seed 0"
+ID validation,"ID(a)_1,,E_4\ kept; others counted invalid",applied to both conditions
+Definitional claims,claim stating what a feature measures without a valid ID is marked unsupported,condition B
+Abstention,"slot pattern (feature name, ROI number or ROI-count definition) must match a retrieved passage",otherwise claim withheld and fixed sentence added

@@ -1,0 +1,5 @@
+# Versions with which the official EGBDPM code reproduced its paper
+# (Supplementary Section S4); used for all EGBDPM runs in Table 7.
+numpy==2.1.2
+scipy==1.14.1
+scikit-learn==1.5.2

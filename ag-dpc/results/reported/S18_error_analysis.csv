@@ -1,0 +1,8 @@
+Category,SPECTF Heart,WDBC,Wine Quality White,All
+Supported by cited passage,0,7,17,24
+Miscited (other retrieved passage supports),0,4,3,7
+Retrieval miss (only non-retrieved passage supports),3,2,1,6
+Unsupported anywhere: external claim,57,41,38,136
+Unsupported anywhere: profile restatement,2,0,9,11
+Unsupported anywhere: outcome claim,0,0,0,0
+No valid citation,4,1,25,30

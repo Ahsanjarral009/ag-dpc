@@ -1,0 +1,8 @@
+Method,Source of values,Search space,Selection
+AG-DPC,submitted single run (frozen code),none (C only),none
+DPC-FM,"reported by Waqas et al. (2026); S3, Jain, Spiral, WDBC, Vote: provided by its authors",k and noise parameter,per metric
+"DPC-KNN, IDPC, FKNN","Lotfi et al. (2020); WDBC, Vote: provided by the authors of Waqas et al. (2026)","k (values up to 2,650 reported)",per metric
+DPC-DBFN,"Lotfi et al. (2020); S3, Jain, Spiral, Vote: obtained here; WDBC: provided by the authors of Waqas et al. (2026)","k; S3: \10,15,20,25,30\",per metric
+SMMP,"published where reported, else ported code",none (automatic),none
+WANN-DPC,"controlled run, official code","D: 2.5 / 30; T: \1.5,,3.5\10,,50\ (25)",D: none; T: per metric
+EGBDPM,"controlled run, official code, pinned env","D: k=3; T: k\3,,10\ (8)",D: none; T: per metric

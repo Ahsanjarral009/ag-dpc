@@ -1,0 +1,5 @@
+Measure,A,B,p,p_Holm,p (Pratt),p_Holm (Pratt)
+Corpus support,0.102,0.212,0.012,0.049,0.011,0.042
+Unsupported-claim rate,0.676,0.566,0.034,0.102,0.033,0.098
+Feature accuracy,0.372,0.350,0.457,0.709,0.426,0.470
+Diagnostic claims,0.300,0.100,0.355,0.709,0.235,0.470

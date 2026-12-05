@@ -1,0 +1,6 @@
+Configuration,Ringnorm,SPECTF Heart,zelnik4,Libras,Vote,Synthetic mean
+Full AG-DPC,0.8356,0.1887,0.9629,0.6473,0.4370,0.9908
+Without density-rank branch,0.0010,0.1940,0.9629,0.6473,0.4370,0.9908
+Without collapse guard,0.8356,0.1887,0.9629,0.5270,0.4370,0.9908
+Without connectivity gate,0.8356,0.1887,0.9629,0.6528,0.0950,0.9908
+Without Otsu noise class,0.8356,0.1887,0.7217,0.6473,0.4370,0.9722

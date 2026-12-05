@@ -1,0 +1,5 @@
+# AG-DPC (Stage I) needs only NumPy and SciPy.
+# Versions below were smoke-tested with Python 3.13.18; replace with the
+# lock file of the reported runs when available (see ENVIRONMENT.md).
+numpy==2.5.3
+scipy==1.18.1
