@@ -1,0 +1,21 @@
+Dataset,C,k,n_roots,Branch,k after guard,Merge,Comp.,f_noise,Noise
+Twenty,20,28,20,spatial,28,none,-,-,no
+S-Set1,15,56,15,spatial,56,none,-,-,no
+2d-20c-no0,20,34,20,spatial,34,none,-,-,no
+Forty,40,20,40,spatial,20,none,-,-,no
+2d-10c,9,41,20,spatial,41,border-link,8,40.3%,no
+Aggregation,7,25,17,spatial,25,border-link,5,31.9%,no
+R15,15,20,15,spatial,20,none,-,-,no
+Spherical,6,18,7,spatial,18,border-link,6,52.3%,no
+Longsquare,6,29,10,spatial,29,border-link,4,46.0%,no
+zelnik4,4,15,16,spatial,15,border-link,1,23.6%,yes
+S3,15,56,16,spatial,56,border-link,1,76.3%,no
+Jain,2,20,10,spatial,20,border-link,2,38.9%,no
+Spiral,3,15,3,spatial,15,none,-,-,no
+Libras,15,17,8,spatial,7,centroid-Ward,24,42.5%,no
+Mfeat,10,40,14,spatial,40,border-link,1,35.1%,no
+Ringnorm,2,60,1,density-rank,-,-,-,-,no
+WDBC,2,22,2,spatial,22,none,-,-,no
+Wine Quality-W,7,68,17,spatial,68,border-link,1,51.9%,no
+SPECTF,2,10,1,density-rank,-,-,-,-,no
+Vote,2,16,34,spatial,16,centroid-Ward,3,70.6%,no

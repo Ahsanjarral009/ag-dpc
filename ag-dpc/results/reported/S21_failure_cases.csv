@@ -1,0 +1,8 @@
+Dataset,Better method(s),Regime,Mechanism or likely cause
+zelnik4,DPC-FM (0.9840 vs 0.9629),P,noise class: DPC-FM's tuned per metric; AG-DPC labels 147 points as noise
+2d-20c-no0,"WANN-DPC, EGBDPM",C,differences <=0.008; no mechanism fires
+Libras,DPC-FM (0.6499 vs 0.6473),P,collapse guard and Ward fallback both fire; centroids of 35 sub-clusters
+SPECTF,"DPC-FM (P), WANN-DPC (C)","P, C",density-rank branch on 80 points; published values use 267 records
+WDBC,EGBDPM tuned,C,"n_roots=C=2: no merging, the two density roots define the partition"
+Wine Quality-W,EGBDPM tuned,C,all methods NMI <0.1; classes overlap with similar dispersion
+Vote,"DPC-FM, DPC-KNN, DPC-DBFN (P); EGBDPM (C)","P, C",tied binary distances; gate holds by one component; Ward on centroids

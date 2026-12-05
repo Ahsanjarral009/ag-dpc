@@ -1,0 +1,5 @@
+Pair,Spearman_rho,p,n
+purity vs grounding,+0.015,0.936,30
+purity vs feature accuracy,-0.166,0.382,30
+purity vs unsupported,-0.247,0.188,30
+size vs grounding,+0.353,0.056,30

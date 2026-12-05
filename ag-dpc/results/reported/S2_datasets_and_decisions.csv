@@ -1,0 +1,21 @@
+Dataset,n,d,C,k,n_roots,Branch,Sub-clusters,Merge,Clusters,Noise
+Twenty,"1,000",2,20,28,20,spatial,20,none,20,0
+S-Set1,"5,000",2,15,56,15,spatial,15,none,15,0
+2d-20c-no0,"1,517",2,20,34,20,spatial,20,none,20,0
+Forty,"1,000",2,40,20,40,spatial,40,none,40,0
+2d-10c,"2,990",2,9,41,20,spatial,20,border-link,9,0
+Aggregation,788,2,7,25,17,spatial,17,border-link,7,0
+R15,600,2,15,20,15,spatial,15,none,15,0
+Spherical,300,2,6,18,7,spatial,7,border-link,6,0
+Longsquare,900,2,6,29,10,spatial,10,border-link,6,0
+zelnik4,622,2,4,15,16,spatial,16,border-link,4,147
+S3,"5,000",2,15,56,16,spatial,16,border-link,15,0
+Jain,373,2,2,20,10,spatial,10,border-link,2,0
+Spiral,312,2,3,15,3,spatial,3,none,3,0
+Libras Movement,360,90,15,17,8,spatial,35 (8),centroid-Ward,15,0
+Mfeat,"2,000",240,10,40,14,spatial,14,border-link,10,0
+SPECTF Heart,80,44,2,10,1,density-rank,-,-,2,0
+Wine Quality-White,"4,898",11,7,68,17,spatial,17,border-link,7,0
+Ringnorm,"7,400",20,2,60,1,density-rank,-,-,2,0
+Breast Cancer WDBC,569,30,2,22,2,spatial,2,none,2,0
+Vote,435,16,2,16,34,spatial,34,centroid-Ward,2,0

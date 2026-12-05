@@ -1,0 +1,23 @@
+name,file,n,d,C,group,source,notes
+Twenty,Twenty.csv,1000,2,20,synthetic,DPC-FM synthetic benchmark (Waqas et al. 2026),
+S-Set1,S-Set1.csv,5000,2,15,synthetic,DPC-FM synthetic benchmark,
+2d-20c-no0,2d-20c-no0.csv,1517,2,20,synthetic,DPC-FM synthetic benchmark,
+Forty,Forty.csv,1000,2,40,synthetic,DPC-FM synthetic benchmark,
+2d-10c,2d-10c.csv,2990,2,9,synthetic,DPC-FM synthetic benchmark,
+Aggregation,Aggregation.csv,788,2,7,synthetic,DPC-FM synthetic benchmark,
+R15,R15.csv,600,2,15,synthetic,DPC-FM synthetic benchmark,
+Spherical,Spherical.csv,300,2,6,synthetic,DPC-FM synthetic benchmark,
+Longsquare,Longsquare.csv,900,2,6,synthetic,DPC-FM synthetic benchmark,
+zelnik4,zelnik4.csv,622,2,4,synthetic,DPC-FM synthetic benchmark,ground truth has 4 clusters + 1 noise class; C=4 supplied
+S3,S3.csv,5000,2,15,synthetic,SMMP benchmark (Guan et al. 2023),
+Jain,Jain.csv,373,2,2,synthetic,SMMP benchmark,
+Spiral,Spiral.csv,312,2,3,synthetic,SMMP benchmark,
+Libras Movement,Libras_Movement.csv,360,90,15,real,UCI Machine Learning Repository,
+Mfeat,Mfeat.csv,2000,240,10,real,UCI Multiple Features (mfeat-pix),
+SPECTF Heart,SPECTF_Heart.csv,80,44,2,real,UCI SPECTF Heart (SPECTF.train; DOI 10.24432/C5N015),80-instance training file only
+Wine Quality-White,Wine_Quality_White.csv,4898,11,7,real,UCI Wine Quality (DOI 10.24432/C56S3T),7 observed quality levels as classes
+Ringnorm,Ringnorm.csv,7400,20,2,real,7400-instance Ringnorm (DPC-FM benchmark),
+Breast Cancer WDBC,Breast_Cancer_WDBC.csv,569,30,2,real,UCI Breast Cancer Wisconsin Diagnostic (DOI 10.24432/C5DW2B),ID column removed
+Vote,Vote.csv,435,16,2,real,UCI Congressional Voting Records,y=1 n=0 ?=0.5; all 435 records
+Letter Recognition,Letter_Recognition.csv,20000,16,26,real,UCI Letter Recognition,submitted row not reproducible (Supplementary Section S2); excluded from counts and tests
+Statlog (Shuttle),Statlog_Shuttle.csv,58000,9,7,real,UCI Statlog Shuttle (shuttle.trn then shuttle.tst),submitted row not reproducible (Supplementary Section S2); excluded from counts and tests
