@@ -11,7 +11,7 @@ AG-DPC is a density-peak method that decides from the data whether to partition 
 
 | Path | What it is |
 |---|---|
-| `dpc_anb_m_unified.py` | **Frozen AG-DPC implementation** used for every reported result (MD5 `d0f031f5454d210e7f8abd83e9d53e14`, as in Supplementary Table S8). NumPy + SciPy only. |
+| `dpc_anb_m_unified.py` | **AG-DPC implementation** used for every reported result (MD5 `d0f031f5454d210e7f8abd83e9d53e14`, as in Supplementary Table S8). NumPy + SciPy only. |
 | `scripts/run_agdpc.py` | Runs AG-DPC on every dataset in `data/`, writes labels, structural decisions (k, n_roots, branch) and NMI/ARI/Purity/RI. |
 | `scripts/check_against_paper.py` | Compares your run with the AG-DPC values of Tables 3–6 and S3–S6 and the decisions of Table S2. |
 | `scripts/prepare_uci.py` | Converts the official UCI files to the expected CSV format. |
@@ -45,6 +45,3 @@ Noise points, when the noise rule fires, receive label `C + 1`.
 
 AG-DPC is deterministic, so a correct setup reproduces the reported values exactly on the 20 re-executable datasets.
 
-## License
-
-`[AUTHOR ACTION: choose and add a LICENSE file]`
