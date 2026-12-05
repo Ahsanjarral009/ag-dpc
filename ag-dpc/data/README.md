@@ -6,4 +6,3 @@ Expected format: one CSV per dataset, named as in `datasets.csv`, with numeric f
 
 `datasets.csv` gives n, d and the supplied C for every dataset. C equals the number of ground-truth classes, except for zelnik4, whose ground truth has four clusters plus a noise class and for which C = 4 is supplied.
 
-[AUTHOR ACTION: if licences allow, add the exact synthetic files used, or their download links, so that `run_agdpc.py` can be run end to end.]
